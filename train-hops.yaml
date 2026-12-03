@@ -493,3 +493,14 @@ train_hops:
     deployed_beta_100: N/A
     notes: >
       This adds Kayak and Yahoo widget telemetry, as well as Privacy widget UI updates.
+
+  - version: 163.0.20261126.170749
+    name: newtab-163.0.0-build1
+    git_sha: 2973a28e08d5251b79121c5c40a9ab77d3222b64
+    mercurial_sha: b60517e40d374d7c20fb716098552b85692e7401
+    deployed_release_25: 02/12/2026 (at 50%, not 25%)
+    deployed_release_100: Pending
+    deployed_beta_100: Pending
+    notes: >
+      The main driver here is that this fixes some behaviours for the Solitaire and Horoscope widgets in advance of an experiment shipping them.
+      
