@@ -499,7 +499,7 @@ train_hops:
     git_sha: 2973a28e08d5251b79121c5c40a9ab77d3222b64
     mercurial_sha: b60517e40d374d7c20fb716098552b85692e7401
     deployed_release_25: 02/12/2026 (at 50%, not 25%)
-    deployed_release_100: Pending
+    deployed_release_100: 03/12/2026
     deployed_beta_100: Pending
     notes: >
       The main driver here is that this fixes some behaviours for the Solitaire and Horoscope widgets in advance of an experiment shipping them.
