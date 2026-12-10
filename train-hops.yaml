@@ -508,7 +508,7 @@ train_hops:
     name: newtab-164.0.0-build1
     git_sha: 6cd7e92c3b17e172c3fd49fd38de99b2f04f501a
     mercurial_sha: ba8e312f5c7a0403a9a92efda28d50c97a5caf6c
-    deployed_release_25: Pending
+    deployed_release_25: 10/12/2026 (at 50%, not 25%)
     deployed_release_100: Pending
     deployed_beta_100: Pending
     notes: >
